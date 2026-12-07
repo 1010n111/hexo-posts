@@ -28,7 +28,8 @@ abbrlink: 1a2b3c4d
 ```
 
 - `abbrlink`：`crc32(title)` 的十六进制，由 dsh 的 `new_post.py` 生成。
-- `permalink`：仅当标题与既有文章重复时添加，形如 `posts/<slug>-<date>/`，避免 URL 冲突。
+- `permalink`：**必填**，由 `new_post.py` 给出，形如 `posts/<slug>/`。文章放在 `_posts/user-content/<日期>/` 子目录，
+  Hexo 全局 `posts/:title/` 会把目录带进 URL，显式 permalink 才能拿到干净地址 `https://119291.xyz/posts/<slug>/`。
 
 ## 流程
 
